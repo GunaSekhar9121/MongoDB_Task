@@ -1,0 +1,62 @@
+[
+    {
+        "customer_id": 101,
+        "name": "Amit Sharma",
+        "email": "amit.sharma@example.com",
+        "phone": "9876543210",
+        "loyalty_points": 250,
+        "address": {
+            "city": "Mumbai",
+            "state": "MH",
+            "pincode": "400001"
+        }
+    },
+    {
+        "customer_id": 102,
+        "name": "Priya Verma",
+        "email": "priya.verma@example.com",
+        "phone": "9123456780",
+        "loyalty_points": 180,
+        "address": {
+            "city": "Delhi",
+            "state": "DL",
+            "pincode": "110001"
+        }
+    },
+    {
+        "customer_id": 103,
+        "name": "Rahul Mehta",
+        "email": "rahul.mehta@example.com",
+        "phone": "9988776655",
+        "loyalty_points": 320,
+        "address": {
+            "city": "Bengaluru",
+            "state": "KA",
+            "pincode": "560001"
+        }
+    },
+    {
+        "customer_id": 104,
+        "name": "Sneha Iyer",
+        "email": "sneha.iyer@example.com",
+        "phone": "9876501234",
+        "loyalty_points": 95,
+        "address": {
+            "city": "Chennai",
+            "state": "TN",
+            "pincode": "600001"
+        }
+    },
+    {
+        "customer_id": 105,
+        "name": "Arjun Patel",
+        "email": "arjun.patel@example.com",
+        "phone": "9812345678",
+        "loyalty_points": 410,
+        "address": {
+            "city": "Ahmedabad",
+            "state": "GJ",
+            "pincode": "380001"
+        }
+    }
+]

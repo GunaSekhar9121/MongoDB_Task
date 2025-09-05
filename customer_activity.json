@@ -1,0 +1,121 @@
+[
+    {
+        "customer_id": 101,
+        "events": [
+            {
+                "type": "page_view",
+                "page": "home",
+                "timestamp": "2025-09-01T10:00:00"
+            },
+            {
+                "type": "click",
+                "product_id": "P123",
+                "timestamp": "2025-09-01T10:05:00"
+            },
+            {
+                "type": "purchase",
+                "order_id": "O987",
+                "amount": 1500,
+                "timestamp": "2025-09-01T10:15:00"
+            }
+        ]
+    },
+    {
+        "customer_id": 102,
+        "events": [
+            {
+                "type": "page_view",
+                "page": "products",
+                "timestamp": "2025-09-02T09:30:00"
+            },
+            {
+                "type": "page_view",
+                "page": "electronics",
+                "timestamp": "2025-09-02T09:35:00"
+            },
+            {
+                "type": "click",
+                "product_id": "P456",
+                "timestamp": "2025-09-02T09:40:00"
+            },
+            {
+                "type": "purchase",
+                "order_id": "O654",
+                "amount": 2300,
+                "timestamp": "2025-09-02T09:50:00"
+            }
+        ]
+    },
+    {
+        "customer_id": 103,
+        "events": [
+            {
+                "type": "page_view",
+                "page": "home",
+                "timestamp": "2025-09-03T11:00:00"
+            },
+            {
+                "type": "click",
+                "product_id": "P789",
+                "timestamp": "2025-09-03T11:05:00"
+            },
+            {
+                "type": "click",
+                "product_id": "P111",
+                "timestamp": "2025-09-03T11:07:00"
+            },
+            {
+                "type": "purchase",
+                "order_id": "O321",
+                "amount": 800,
+                "timestamp": "2025-09-03T11:20:00"
+            }
+        ]
+    },
+    {
+        "customer_id": 104,
+        "events": [
+            {
+                "type": "page_view",
+                "page": "home",
+                "timestamp": "2025-09-04T08:10:00"
+            },
+            {
+                "type": "page_view",
+                "page": "fashion",
+                "timestamp": "2025-09-04T08:12:00"
+            },
+            {
+                "type": "click",
+                "product_id": "P222",
+                "timestamp": "2025-09-04T08:15:00"
+            }
+        ]
+    },
+    {
+        "customer_id": 105,
+        "events": [
+            {
+                "type": "page_view",
+                "page": "home",
+                "timestamp": "2025-09-05T14:00:00"
+            },
+            {
+                "type": "page_view",
+                "page": "offers",
+                "timestamp": "2025-09-05T14:05:00"
+            },
+            {
+                "type": "click",
+                "product_id": "P333",
+                "timestamp": "2025-09-05T14:10:00"
+            },
+            {
+                "type": "purchase",
+                "order_id": "O999",
+                "amount": 1200,
+                "timestamp": "2025-09-05T14:20:00"
+            }
+        ]
+    }
+]
